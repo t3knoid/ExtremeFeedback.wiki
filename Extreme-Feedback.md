@@ -1,5 +1,5 @@
 # Extreme Feedback
-Experiments on extreme feedback devices.
+Experiments on extreme feedback devices. Learn how to provide feedback using external devices.
 
 # Background
 This project will be used to learn how to program extreme feedback devices. A simple of such a device is a lamp or LED connected to the computer that will provide some sort of status. Instructions on how to create hardware and software components will be provided.

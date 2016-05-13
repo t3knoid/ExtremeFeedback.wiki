@@ -4,7 +4,8 @@ This project despite its name is not quite simple. It has several advanced topic
 # Hardware
 For this project a USB cable will be connected to a device that will control the LED. We will use the [Adafruit FT232H ](https://www.adafruit.com/products/2264) general purpose I/o board. This board allows us to control LEDs directly from the computer's USB port. 
 
-* http://www.ftdichip.com/Products/ICs/FT232H.htm
+* [FTDI FT232H Product Information Page](http://www.ftdichip.com/Products/ICs/FT232H.htm)
+* [Device Driver Downloads](http://www.ftdichip.com/Drivers/VCP.htm)
 
 # Software
 A simple C# application using SharpUSBLib will be used to control the device.

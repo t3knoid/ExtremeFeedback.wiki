@@ -7,6 +7,7 @@ For this project a USB cable will be connected to a device that will control the
 * [FTDI FT232H Product Information Page](http://www.ftdichip.com/Products/ICs/FT232H.htm)
 * [Device Driver Downloads](http://www.ftdichip.com/Drivers/VCP.htm)
 * [Driver Installation Guides](http://www.ftdichip.com/Support/Documents/InstallGuides.htm)
+* [FTDI's D2XX C# Sample Code](http://www.ftdichip.com/Support/SoftwareExamples/CodeExamples/CSharp.htm)
 
 # Software
 A simple C# application using SharpUSBLib will be used to control the device.
